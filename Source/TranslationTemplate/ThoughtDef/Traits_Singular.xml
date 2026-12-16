@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  <!-- EN: 没有对象 -->
-  <Ling_NoGod_14.stages.0.label>没有对象</Ling_NoGod_14.stages.0.label>
-  <!-- EN: 哦老天啊,居然没有人和我这么优秀的人在一起 -->
-  <Ling_NoGod_14.stages.0.description>哦老天啊,居然没有人和我这么优秀的人在一起</Ling_NoGod_14.stages.0.description>
-  <!-- EN: 只有一个对象 -->
-  <Ling_NoGod_14.stages.1.label>只有一个对象</Ling_NoGod_14.stages.1.label>
-  <!-- EN: 我这么优秀的人居然只有一个伴侣 -->
-  <Ling_NoGod_14.stages.1.description>我这么优秀的人居然只有一个伴侣</Ling_NoGod_14.stages.1.description>
-  <!-- EN: 有两个对象 -->
-  <Ling_NoGod_14.stages.2.label>有两个对象</Ling_NoGod_14.stages.2.label>
-  <!-- EN: 还算勉勉强强吧... -->
-  <Ling_NoGod_14.stages.2.description>还算勉勉强强吧...</Ling_NoGod_14.stages.2.description>
-  <!-- EN: 有多个对象 -->
-  <Ling_NoGod_14.stages.3.label>有多个对象</Ling_NoGod_14.stages.3.label>
-  <!-- EN: 这才是完美的生活! -->
-  <Ling_NoGod_14.stages.3.description>这才是完美的生活!</Ling_NoGod_14.stages.3.description>
+  <!-- EN: No objects -->
+  <Ling_NoGod_14.stages.No_objects.label>No objects</Ling_NoGod_14.stages.No_objects.label>
+  <!-- EN: Oh my God, there’s actually no one out there who’s as amazing as me. -->
+  <Ling_NoGod_14.stages.No_objects.description>Oh my God, there’s actually no one out there who’s as amazing as me.</Ling_NoGod_14.stages.No_objects.description>
+  <!-- EN: Only one object -->
+  <Ling_NoGod_14.stages.Only_one_object.label>Only one object</Ling_NoGod_14.stages.Only_one_object.label>
+  <!-- EN: I’m such an amazing person, yet I only have one partner. -->
+  <Ling_NoGod_14.stages.Only_one_object.description>I’m such an amazing person, yet I only have one partner.</Ling_NoGod_14.stages.Only_one_object.description>
+  <!-- EN: There are two objects -->
+  <Ling_NoGod_14.stages.There_are_two_objects.label>There are two objects</Ling_NoGod_14.stages.There_are_two_objects.label>
+  <!-- EN: It's passable, I guess... -->
+  <Ling_NoGod_14.stages.There_are_two_objects.description>It's passable, I guess...</Ling_NoGod_14.stages.There_are_two_objects.description>
+  <!-- EN: There are multiple objects -->
+  <Ling_NoGod_14.stages.There_are_multiple_objects.label>There are multiple objects</Ling_NoGod_14.stages.There_are_multiple_objects.label>
+  <!-- EN: Now that’s the perfect life! -->
+  <Ling_NoGod_14.stages.There_are_multiple_objects.description>Now that’s the perfect life!</Ling_NoGod_14.stages.There_are_multiple_objects.description>
   <!-- EN: nonsense -->
   <Ling_NoGod_Nonsense.stages.nonsense.label>nonsense</Ling_NoGod_Nonsense.stages.nonsense.label>
   <!-- EN: nonsense -->

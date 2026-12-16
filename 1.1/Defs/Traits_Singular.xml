@@ -10,8 +10,8 @@
     <commonality>0.1</commonality>
     <degreeDatas>
       <li>
-        <label>免疫缺失</label>
-        <description>{PAWN_nameDef}的免疫系统有着严重缺陷,{PAWN_pronoun}的免疫能力几乎不存在,几乎一点小病都能使其死亡.</description>
+        <label>Immune Deficiency</label>
+        <description>{PAWN_nameDef}’s immune system has serious flaws; {PAWN_pronoun} has virtually no immunity and can die from even the slightest illness.</description>
         <statFactors>
           <ImmunityGainSpeed>0</ImmunityGainSpeed>
         </statFactors>
@@ -23,8 +23,8 @@
     <commonality>0.1</commonality>
     <degreeDatas>
       <li>
-        <label>精神狂躁</label>
-        <description>{PAWN_nameDef}难以控制自己的精神,经常会不分场合的向周围的人发泄无缘由的怒火.</description>
+        <label>Mental Mania</label>
+        <description>{PAWN_nameDef} has difficulty controlling their emotions and often lashes out at those around them with unwarranted anger, regardless of the situation.</description>
         <theOnlyAllowedMentalBreaks>
           <li>Berserk</li>
         </theOnlyAllowedMentalBreaks>
@@ -42,8 +42,8 @@
     <commonality>0.1</commonality>
     <degreeDatas>
       <li>
-        <label>不值分文</label>
-        <description>由于不知名的原因,{PAWN_nameDef}不管做出什么惊人的壮举,{PAWN_pronoun}的身价也不会发生一丝一毫的的变化,即使在奴隶商场上也不会有人愿意去购买{PAWN_pronoun}.</description>
+        <label>Not worth a penny</label>
+        <description>For unknown reasons, no matter what amazing feats {PAWN_nameDef} accomplishes, {PAWN_pronoun}’s value will not change in the slightest, and no one will be willing to buy {PAWN_pronoun} even at the slave market.</description>
         <marketValueFactorOffset>-1</marketValueFactorOffset>
       </li>
     </degreeDatas>
@@ -53,8 +53,8 @@
     <commonality>0.1</commonality>
     <degreeDatas>
       <li>
-        <label>畏寒体质</label>
-        <description>{PAWN_nameDef}对寒冷环境的抗性很弱,很容易就被冻伤.</description>
+        <label>Cold Sensitivity</label>
+        <description>{PAWN_nameDef} has very low resistance to cold environments and is easily susceptible to frostbite.</description>
         <statOffsets>
           <ComfyTemperatureMin>15</ComfyTemperatureMin>
           <ComfyTemperatureMax>5</ComfyTemperatureMax>
@@ -67,8 +67,8 @@
     <commonality>0.1</commonality>
     <degreeDatas>
       <li>
-        <label>畏热体质</label>
-        <description>{PAWN_nameDef}对炎热环境的抗性很弱,很容易就被灼伤.</description>
+        <label>Heat-Sensitive Constitution</label>
+        <description>{PAWN_nameDef} has very low resistance to hot environments and is easily scorched.</description>
         <statOffsets>
           <ComfyTemperatureMin>-5</ComfyTemperatureMin>
           <ComfyTemperatureMax>-15</ComfyTemperatureMax>
@@ -81,8 +81,8 @@
     <commonality>0.1</commonality>
     <degreeDatas>
       <li>
-        <label>杠精</label>
-        <description>{PAWN_nameDef}喜欢通过抬杠来获取快感,总喜欢无视或曲解他人逻辑来唱反调激怒别人.</description>
+        <label>Troll</label>
+        <description>{PAWN_nameDef} gets a thrill out of arguing; they constantly ignore or twist others’ logic to be contrary and provoke people.</description>
       </li>
     </degreeDatas>
   </TraitDef>
@@ -173,8 +173,8 @@
     <commonality>0.1</commonality>
     <degreeDatas>
       <li>
-        <label>数学白痴</label>
-        <description>{PAWN_nameDef}大脑用于进行计算的部分存在一些缺陷,每当进行交易或计算工作的时候总会出那么点错误.</description>
+        <label>Math-impaired</label>
+        <description>{PAWN_nameDef}The part of the brain responsible for computation has some defects, so minor errors always occur whenever transactions or calculations are performed.</description>
         <statOffsets>
           <SocialImpact>-5</SocialImpact>
           <TradePriceImprovement>-5</TradePriceImprovement>
@@ -189,8 +189,8 @@
     <commonality>0.1</commonality>
     <degreeDatas>
       <li>
-        <label>身体畸形</label>
-        <description>{PAWN_nameDef}的身体宛如重灾车祸现场一般,而且{PAWN_pronoun}由于肢体的畸形导致各方面的能力都弱于常人.</description>
+        <label>Physical Deformities</label>
+        <description>{PAWN_nameDef}’s body resembles the scene of a severe car accident, and due to physical deformities, {PAWN_pronoun}’s abilities in all areas are weaker than those of an average person.</description>
         <statOffsets>
           <PawnBeauty>-4</PawnBeauty>
           <GlobalLearningFactor>-0.3</GlobalLearningFactor>
@@ -216,8 +216,8 @@
     <commonality>0.1</commonality>
     <degreeDatas>
       <li>
-        <label>傲慢</label>
-        <description>{PAWN_nameDef}自视甚高,认为自己什么都懂,不需要学习.</description>
+        <label>Arrogance</label>
+        <description>{PAWN_nameDef}Is very full of himself and thinks he knows everything and doesn’t need to learn anything.</description>
         <statOffsets>
           <GlobalLearningFactor>-10</GlobalLearningFactor>
         </statOffsets>
@@ -289,8 +289,8 @@
     <commonality>0.1</commonality>
     <degreeDatas>
       <li>
-        <label>贪色</label>
-        <description>{PAWN_nameDef}对色欲十分贪婪,如果没有拥有多个情人,就会十分痛苦.</description>
+        <label>Greed</label>
+        <description>{PAWN_nameDef} is extremely lustful; if they do not have multiple lovers, they will suffer greatly.</description>
       </li>
     </degreeDatas>
   </TraitDef>
@@ -303,23 +303,23 @@
     </requiredTraits>
     <stages>
       <li>
-        <label>没有对象</label>
-        <description>哦老天啊,居然没有人和我这么优秀的人在一起</description>
+        <label>No objects</label>
+        <description>Oh my God, there’s actually no one out there who’s as amazing as me.</description>
         <baseMoodEffect>-15</baseMoodEffect>
       </li>
       <li>
-        <label>只有一个对象</label>
-        <description>我这么优秀的人居然只有一个伴侣</description>
+        <label>Only one object</label>
+        <description>I’m such an amazing person, yet I only have one partner.</description>
         <baseMoodEffect>-5</baseMoodEffect>
       </li>
       <li>
-        <label>有两个对象</label>
-        <description>还算勉勉强强吧...</description>
+        <label>There are two objects</label>
+        <description>It's passable, I guess...</description>
         <baseMoodEffect>5</baseMoodEffect>
       </li>
       <li>
-        <label>有多个对象</label>
-        <description>这才是完美的生活!</description>
+        <label>There are multiple objects</label>
+        <description>Now that’s the perfect life!</description>
         <baseMoodEffect>30</baseMoodEffect>
       </li>
     </stages>
